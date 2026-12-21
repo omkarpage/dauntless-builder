@@ -15,9 +15,9 @@ const NotFoundPage: React.FC = () => {
 
             <Link
                 className="mt-4 inline-flex items-center gap-2 text-accent underline"
-                to="/"
+                to="/b/new"
             >
-                {t("drawer.home")}
+                {t("drawer.new-build")}
             </Link>
 
             <img

@@ -9,7 +9,6 @@ import BuildPage from "@/features/build/BuildPage";
 import NewBuildPage from "@/features/build/NewBuildPage";
 import BuildFinderPage from "@/features/finder/BuildFinderPage";
 import FavoritesPage from "@/features/favorites/FavoritesPage";
-import HomePage from "@/features/home/HomePage";
 import NotFoundPage from "@/features/misc/NotFoundPage";
 import MetaBuildsPage from "@/features/meta/MetaBuildsPage";
 import SettingsPage from "@/features/settings/SettingsPage";
@@ -23,7 +22,7 @@ const App: React.FC = () => {
         <BrowserRouter basename={import.meta.env.BASE_URL}>
             <Layout>
             <Routes>
-                <Route element={<HomePage />} path="/" />
+                <Route element={<Navigate replace to="/b/new" />} path="/" />
                 <Route element={<Navigate replace to="/b/new" />} path="/b" />
                 <Route element={<NewBuildPage />} path="/b/new" />
                 <Route element={<BuildFinderPage />} path="/b/finder">

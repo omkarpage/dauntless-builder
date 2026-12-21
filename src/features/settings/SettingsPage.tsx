@@ -1,19 +1,12 @@
 import dauntlessBuilderData from "@/data/Data";
 import { usePageMeta } from "@/hooks/page-meta";
-import {
-    currentLanguage,
-    getNativeLanguageName,
-    isBetaLanguage,
-    isCommunityLanguage,
-    Language,
-} from "@/i18n";
 import { useConfiguration } from "@/state/configuration";
-import { Checkbox, Select } from "@/ui/inputs";
-import { Card, Chip, SectionTitle } from "@/ui/primitives";
+import { Checkbox } from "@/ui/inputs";
+import { Card, SectionTitle } from "@/ui/primitives";
 import { downloadJsonObject } from "@/utils/download-json";
 import log, { Logger } from "@/utils/logger";
 import { exportState, persistState } from "@/utils/state";
-import { Code, Database, Download, Languages, ScrollText, Search, Sun, Upload, Users } from "lucide-react";
+import { Code, Database, Download, ScrollText, Search, Upload } from "lucide-react";
 import React, { ReactNode } from "react";
 import { useTranslation } from "react-i18next";
 
@@ -39,15 +32,9 @@ const SettingsPage: React.FC = () => {
     usePageMeta({ title: t("pages.settings.title") });
 
     const devMode = useConfiguration(state => state.devMode);
-    const language = useConfiguration(state => state.language);
-    const lightModeEnabled = useConfiguration(state => state.lightModeEnabled);
     const finderPerkMatchingEnabled = useConfiguration(state => state.finderPerkMatchingEnabled);
     const setDevMode = useConfiguration(state => state.setDevMode);
-    const setLanguage = useConfiguration(state => state.setLanguage);
-    const setLightModeEnabled = useConfiguration(state => state.setLightModeEnabled);
     const setFinderPerkMatching = useConfiguration(state => state.setFinderPerkMatching);
-
-    const activeLanguage = language ?? currentLanguage();
 
     const handleFileImport = (event: React.ChangeEvent<HTMLInputElement>) => {
         const files = event.target.files;
@@ -105,53 +92,6 @@ const SettingsPage: React.FC = () => {
             <section>
                 <SectionTitle>{t("pages.settings.general")}</SectionTitle>
                 <Card className="divide-y divide-border px-4">
-                    <SettingsRow
-                        icon={<Languages className="h-5 w-5" />}
-                        label={t("pages.settings.language")}
-                    >
-                        <div className="flex w-full flex-col gap-2 sm:w-80">
-                            <Select
-                                onChange={value => setLanguage(value as Language)}
-                                options={Object.keys(Language).map(key => {
-                                    const lang = Language[key as keyof typeof Language];
-                                    const nativeName = getNativeLanguageName(lang);
-                                    return {
-                                        value: lang,
-                                        label: `${nativeName !== null ? `${nativeName} (${key})` : key}${
-                                            isBetaLanguage(lang) ? " (beta)" : ""
-                                        }${isCommunityLanguage(lang) ? " (community)" : ""}`,
-                                    };
-                                })}
-                                value={activeLanguage}
-                            />
-                            <div className="flex flex-wrap items-center gap-2">
-                                {isBetaLanguage(activeLanguage) ? (
-                                    <Chip
-                                        label="Beta"
-                                        tone="warning"
-                                    />
-                                ) : null}
-                                {isCommunityLanguage(activeLanguage) ? (
-                                    <span className="flex items-start gap-1.5 text-xs text-muted">
-                                        <Users className="mt-0.5 h-3.5 w-3.5 shrink-0" />
-                                        {t("pages.settings.community-language")}
-                                    </span>
-                                ) : null}
-                            </div>
-                        </div>
-                    </SettingsRow>
-                    <SettingsRow
-                        icon={<Sun className="h-5 w-5" />}
-                        label={t("pages.settings.enable-light-mode")}
-                    >
-                        <div className="flex justify-end">
-                            <Checkbox
-                                checked={lightModeEnabled}
-                                label=""
-                                onChange={setLightModeEnabled}
-                            />
-                        </div>
-                    </SettingsRow>
                     <SettingsRow
                         icon={<Code className="h-5 w-5" />}
                         label={t("pages.settings.dev-mode-toggle")}
