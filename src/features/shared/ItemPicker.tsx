@@ -332,9 +332,9 @@ export const MiniItemPicker: React.FC<MiniItemPickerProps> = ({ item, itemType, 
     };
 
     return (
-        <div className="card flex items-center gap-2 p-2">
+        <div className="card relative">
             <button
-                className="flex items-center gap-2 text-left"
+                className="flex w-full items-center gap-2 p-2 pr-10 text-left"
                 onClick={onSelect}
                 type="button"
             >
@@ -349,6 +349,7 @@ export const MiniItemPicker: React.FC<MiniItemPickerProps> = ({ item, itemType, 
             </button>
             {hasItem ? (
                 <IconButton
+                    className="absolute right-1.5 top-1/2 z-10 -translate-y-1/2"
                     label={t("terms.unselect")}
                     onClick={onClear}
                 >
