@@ -6,7 +6,7 @@ A modern rebuild of [Dauntless Builder Reforged](https://github.com/atomicptr/da
 build planner from the "Reforged" era of Dauntless - with a cleaner, faster interface and the exact same
 feature set.
 
-**Live: https://omkarpage.github.io/dauntless-builder/**
+**Live site: [https://omkarpage.github.io/dauntless-builder/](https://omkarpage.github.io/dauntless-builder/)**
 
 ## Features
 
