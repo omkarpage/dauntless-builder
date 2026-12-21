@@ -1,0 +1,183 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --bg: 247 248 250;
+        --surface: 255 255 255;
+        --raised: 255 255 255;
+        --border: 219 225 232;
+        --fg: 23 28 35;
+        --muted: 96 106 120;
+        --accent: 217 119 6;
+        --accent-fg: 255 255 255;
+        --success: 22 163 74;
+        --warning: 202 138 4;
+        --error: 220 38 38;
+
+        color-scheme: light;
+    }
+
+    .dark {
+        --bg: 14 17 22;
+        --surface: 22 27 34;
+        --raised: 31 37 46;
+        --border: 51 59 70;
+        --fg: 226 232 240;
+        --muted: 139 148 158;
+        --accent: 245 158 11;
+        --accent-fg: 24 18 4;
+        --success: 74 222 128;
+        --warning: 250 204 21;
+        --error: 248 113 113;
+
+        color-scheme: dark;
+    }
+
+    html,
+    body,
+    #app {
+        height: 100%;
+    }
+
+    body {
+        @apply bg-bg text-fg antialiased;
+        font-feature-settings: "cv02", "cv03", "cv04";
+    }
+
+    ::selection {
+        @apply bg-accent/30;
+    }
+
+    *:focus-visible {
+        @apply outline-none ring-2 ring-accent/70 ring-offset-2 ring-offset-bg;
+    }
+
+    /* thin, unobtrusive scrollbars */
+    ::-webkit-scrollbar {
+        width: 10px;
+        height: 10px;
+    }
+    ::-webkit-scrollbar-track {
+        background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+        @apply rounded-full border-2 border-transparent bg-border;
+        background-clip: padding-box;
+    }
+}
+
+@layer components {
+    .card {
+        @apply rounded-xl border border-border bg-surface shadow-card;
+    }
+
+    .input {
+        @apply w-full rounded-lg border border-border bg-surface px-3 py-2 text-sm text-fg placeholder:text-muted
+            focus:border-accent/70 disabled:cursor-not-allowed disabled:opacity-50;
+    }
+
+    .chip {
+        @apply inline-flex items-center gap-1 rounded-full border border-border bg-raised px-2.5 py-1 text-xs font-medium;
+    }
+
+    /* CSS tooltip (desktop); on touch the content is shown inline elsewhere */
+    .tooltip {
+        @apply pointer-events-none absolute bottom-full left-1/2 z-50 mb-2 hidden -translate-x-1/2 whitespace-normal
+            rounded-lg border border-border bg-raised px-3 py-2 text-left text-xs font-normal text-fg opacity-0
+            shadow-pop transition-opacity duration-150;
+        width: max-content;
+        max-width: 20rem;
+    }
+    .tooltip-host:hover .tooltip,
+    .tooltip-host:focus-visible .tooltip {
+        @apply block opacity-100;
+    }
+}
+
+@layer utilities {
+    .no-scrollbar::-webkit-scrollbar {
+        display: none;
+    }
+    .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+
+    /* keep long item lists cheap to render */
+    .content-auto {
+        content-visibility: auto;
+        contain-intrinsic-size: auto 56px;
+    }
+
+    /* item rarity colours (game data) */
+    .rarity-uncommon {
+        border-color: #00ca3c;
+        background-color: rgb(0 202 60 / 0.08);
+    }
+    .rarity-rare {
+        border-color: #0072eb;
+        background-color: rgb(0 114 235 / 0.08);
+    }
+    .rarity-epic {
+        border-color: #ba00ff;
+        background-color: rgb(186 0 255 / 0.08);
+    }
+    .rarity-exotic {
+        border-color: #ff8f00;
+        background-color: rgb(255 143 0 / 0.08);
+    }
+
+    .rarity-bg-uncommon {
+        background-color: #00ca3c;
+    }
+    .rarity-bg-rare {
+        background-color: #0072eb;
+    }
+    .rarity-bg-epic {
+        background-color: #ba00ff;
+    }
+    .rarity-bg-exotic {
+        background-color: #ff8f00;
+    }
+
+    /* dialog transitions */
+    @keyframes overlay-fade-in {
+        from {
+            opacity: 0;
+        }
+        to {
+            opacity: 1;
+        }
+    }
+    @keyframes dialog-pop-in {
+        from {
+            opacity: 0;
+            transform: scale(0.95);
+        }
+        to {
+            opacity: 1;
+            transform: scale(1);
+        }
+    }
+    @keyframes sheet-up {
+        from {
+            opacity: 0;
+            transform: translateY(1.5rem);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    .animate-overlay-fade-in {
+        animation: overlay-fade-in 0.15s ease-out;
+    }
+    .animate-dialog-pop-in {
+        animation: dialog-pop-in 0.18s ease-out;
+    }
+    .animate-sheet-up {
+        animation: sheet-up 0.22s ease-out;
+    }
+}

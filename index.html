@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" class="dark">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Dauntless Builder</title>
+        <meta name="description" content="Create and share Dauntless builds with your friends!" />
+        <meta name="theme-color" content="#0e1116" />
+        <meta property="og:site_name" content="Dauntless Builder" />
+        <meta property="og:title" content="Dauntless Builder" />
+        <meta property="og:description" content="Create and share Dauntless builds with your friends!" />
+        <meta property="og:type" content="website" />
+        <meta property="og:image" content="/dauntless-builder/assets/icon.png" />
+        <link rel="icon" type="image/png" href="/dauntless-builder/assets/icon.png" />
+        <script>
+            // SPA path restore for GitHub Pages (404.html redirect trick)
+            (function (l) {
+                if (l.search[1] === "/") {
+                    var decoded = l.search
+                        .slice(1)
+                        .split("&")
+                        .map(function (s) {
+                            return s.replace(/~and~/g, "&");
+                        })
+                        .join("?");
+                    window.history.replaceState(null, null, l.pathname.slice(0, -1) + decoded + l.hash);
+                }
+            })(window.location);
+        </script>
+    </head>
+    <body>
+        <div id="app"></div>
+        <script type="module" src="/src/main.tsx"></script>
+    </body>
+</html>

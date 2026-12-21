@@ -1,0 +1,401 @@
+{
+    "alert": {
+        "translation-warning": "Stai visualizzando questa pagina con la tua lingua impostata a <b>{{languageName}}</b>, le traduzioni sono attualmente in beta e potrebbero risultare incorrette. Se conoscete questa lingua, si prega di considerare <a style=\"color: #fff;\" target=\"_blank\" href=\"{{crowdinLink}}\">contribuzioni agli sforzi di traduzione</a>."
+    },
+    "app-name": "Dauntless Builder",
+    "components": {
+        "build-menu": {
+            "added-build-to-favorites": "Aggiunta la build \"{{name}}\" ai preferiti.",
+            "build-name": "Nome Build",
+            "copied-to-clipboard": "Copiato negli Appunti",
+            "copy-to-clipboard": "Copia build negli appunti",
+            "favorite-build": "Aggiungi questa build ai tuoi preferiti",
+            "open-last-edited-build": "Apri l'ultima build che hai modificato",
+            "remove-build-from-favorites": "Rimossa la build \"{{name}}\" dai preferiti.",
+            "set-build-name": "Imposta il nome della Build",
+            "unfavorite-build": "Rimuovi questa build dai tuoi preferiti"
+        },
+        "build-warning": {
+            "invalid-build": "A causa dei cambiamenti in Dauntless questa build non è più compatibile con l'attuale versione di Dauntless Builder, una o più parti sono state rimosse per visualizzarla.",
+            "upgraded-build": "Questa build è stata realizzata per una versione precedente di Dauntless e potrebbe essere obsoleta."
+        },
+        "event-marker": "Questo oggetto faceva parte di un evento e non può più essere ottenuto.",
+        "item-picker": {
+            "lantern-hold-line": "<b>$t(terms.hold)</b>: {{hold}}",
+            "omnicell-passive-line": "<b>$t(terms.passive)</b>: {{passive}}"
+        },
+        "item-select-dialog": {
+            "select-text": "Seleziona {{name}}"
+        },
+        "recommended": "Quest'oggetto è conosciuto per essere fantastico, per favore usalo."
+    },
+    "drawer": {
+        "about": "$t(pages.about.title)",
+        "build-finder": "$t(pages.build-finder.title)",
+        "home": "$t(pages.home.title)",
+        "meta-builds": "$t(pages.metabuilds.title)",
+        "my-builds": "$t(pages.favorites.title)",
+        "new-build": "Nuova Build",
+        "settings": "$t(pages.settings.title)",
+        "trials": "$t(pages.trials.title)"
+    },
+    "feature-disabled-browser": "Questa funzione è attualmente disabilitata per questo browser web.",
+    "misc": {
+        "dauntless-version": "Dauntless v{{version}}",
+        "discord-server": "Server Discord del Dauntless Builder",
+        "github-repository": "Github Repository",
+        "patch-url": "https://playdauntless.com/patch-notes/{{version}}",
+        "something-went-wrong": "Qualcosa è andato storto! Per favore invia il registro dell'errore qui sotto nel nostro Discord e prova a ricaricare il sito. Grazie mille!",
+        "x-twitter": "Dauntless Builder su X.com"
+    },
+    "pages": {
+        "404": {
+            "not-found": "Pagina non trovata"
+        },
+        "about": {
+            "assets": "Assetti",
+            "assets-text": "Tutti i assetti connessi a Dauntless sono proprietà intellettuale di Phoenix Labs.",
+            "build-info": "Ultimo aggiornamento: {{buildString}}",
+            "contributors": "Contributori",
+            "dependencies": "Dipendenze ({{number}})",
+            "main-text": "Dauntless Builder è software libero e open source concesso sotto i termini della licenza <a style=\"color: #fff;\" href=\"{{licenseUrl}}\" target=\"_blank\">AGPLv3</a>.",
+            "privacy": "Privacy",
+            "privacy-text": "Non stiamo raccogliendo alcun dato.",
+            "source-code": "Codice sorgente",
+            "title": "Info",
+            "translators": "Traduttori"
+        },
+        "build": {
+            "click-here-to-select": "Clicca qui per selezionare.",
+            "copy-build-to-finder": "Copia build su Finder",
+            "filter-by": "Filtra per {{name}}",
+            "no-perks": "Nessuna cella disponibile.",
+            "no-x-selected": "Nessuna <b>{{name}}</b> selezionata.",
+            "part-select-dialog-title": "Seleziona la parte dell'arma",
+            "power-surged-add": "Aumenta Potenza",
+            "power-surged-remove": "Potenza Base",
+            "title": "Build {{weaponName}} {{omnicell}}",
+            "toggle-filters": "Mostra/nascondi filtri",
+            "toggle-unique-effects": "Mostra/nascondi effetti unici"
+        },
+        "build-finder": {
+            "builds-title": "Build ({{num}})",
+            "clear-items": "Rimuovi elementi",
+            "clear-perks": "Rimuovi tutte le celle",
+            "dev-number-of-builds": "Numero di Builds: {{num}}",
+            "dev-number-of-perks": "Numero di Celle selezionate: {{num}}",
+            "dev-options-title": "Opzioni Di Sviluppo",
+            "dev-set-perks": "Seleziona Celle",
+            "filter-perks": "Filtra Celle...",
+            "filter-title": "Filtro",
+            "options-title": "Impostazioni",
+            "perk-matching-enabled": "Abilita la selezione intelligente dei vantaggi (Costi elevati nelle prestazioni, se noti qualche problema con le prestazioni togli la spunta qui)",
+            "perks-title": "$t(terms.perks)",
+            "preselect-title": "Seleziona elementi",
+            "remove-exotics": "Rimuovi oggetti esotici",
+            "remove-legendary": "Rimuovi armi leggendarie",
+            "title": "Build Finder"
+        },
+        "favorites": {
+            "build-name": "Nome Build",
+            "edit-name": "Modifica nome dei preferiti",
+            "title": "Le mie Build"
+        },
+        "home": {
+            "contributing-text": "Se sei interessato a contribuire al codice o in particolare alle localizzazioni, vai al nostro <a style='color: white;' href='{{githubUrl}}' target='_blank'>GitHub</a>!",
+            "contributing-title": "Contributi",
+            "links": {
+                "discord": "Discord",
+                "github": "Github",
+                "localize": "Contribuisci alla traduzione"
+            },
+            "links-title": "Link",
+            "localization-text": "Il Dauntless Builder ora supporta le localizzazioni, per favore vai alla pagina Impostazioni e seleziona la lingua preferita se non è già stata presa automaticamente! Se quella lingua non è attualmente supportata e saresti interessato ad aiutare, leggi la sezione \"Contribuisci\" qui sotto.",
+            "localization-title": "Lingua",
+            "test-builds": "Test Build",
+            "title": "Home",
+            "welcome-text": "Un'applicazione web gratuita e open source per la creazione e la condivisione di build per il popolare gioco gratuito Dauntless.",
+            "welcome-title": "Benvenuto nel Dauntless Builder"
+        },
+        "metabuilds": {
+            "generated": {
+                "buildTitles": {
+                    "Agarus (K) Speed": "$t(terms.behemoths.Agarus) (K) Rapidità",
+                    "Agarus (K) Survival": "$t(terms.behemoths.Agarus) (K) Sopravvivenza",
+                    "Agarus (Khar) Wound": "$t(terms.behemoths.Agarus) (Khar) Wound",
+                    "Agarus (Khara) Wound": "$t(terms.behemoths.Agarus) ($t(terms.behemoths.Kharabak)) Ferita",
+                    "Agarus (Kharabak)": "$t(terms.behemoths.Agarus) ($t(terms.behemoths.Kharabak))",
+                    "Agarus (Koshai)": "$t(terms.behemoths.Agarus) ($t(terms.behemoths.Koshai))",
+                    "Charrogg": "$t(terms.behemoths.Charrogg)",
+                    "Chrono (R) Speed": "$t(terms.behemoths.Chronovore) (R) Speed",
+                    "Chrono (Reza)": "$t(terms.behemoths.Chronovore) ($t(terms.behemoths.Rezakiri))",
+                    "Chrono (Reza) Wound": "$t(terms.behemoths.Chronovore) ($t(terms.behemoths.Rezakiri)) Wound",
+                    "Chrono (V) Speed": "$t(terms.behemoths.Chronovore) (V) Speed",
+                    "Chrono (V) Survival": "$t(terms.behemoths.Chronovore) (V) Survival",
+                    "Chrono (Valo)": "$t(terms.behemoths.Chronovore) ($t(terms.behemoths.Valomyr))",
+                    "Disc Adrenaline": "Cella Adrenalina",
+                    "Disc Impulse": "Cella Impulso",
+                    "Disc Pred": "Cella del Predatore",
+                    "Disc Sav": "Cella della Ferocia",
+                    "Hellion": "$t(terms.behemoths.Hellion)",
+                    "Kharabak": "$t(terms.behemoths.Kharabak)",
+                    "Malk (S) Speed": "$t(terms.behemoths.Malkarion) (S) Speed",
+                    "Malk (S) Survival": "$t(terms.behemoths.Malkarion) (S) Survival",
+                    "Malk (Sahvyt)": "$t(terms.behemoths.Malkarion) ($t(terms.behemoths.Sahvyt))",
+                    "Malk (Sahvyt) Wound": "$t(terms.behemoths.Malkarion) ($t(terms.behemoths.Sahvyt)) Wound",
+                    "Pangar": "$t(terms.behemoths.Pangar)",
+                    "Prismedic": "Prismatica",
+                    "Rezakiri": "$t(terms.behemoths.Rezakiri)",
+                    "Riftstalker": "$t(terms.behemoths.Riftstalker)",
+                    "Sahvyt": "$t(terms.behemoths.Sahvyt)",
+                    "Thrax (R) Speed": "$t(terms.behemoths.Thrax) (R) Speed",
+                    "Thrax (R) Survival": "$t(terms.behemoths.Thrax) (R) Survival",
+                    "Thrax (Rift)": "$t(terms.behemoths.Thrax) ($t(terms.behemoths.Riftstalker))",
+                    "Thrax (Rift) Wound": "$t(terms.behemoths.Thrax) ($t(terms.behemoths.Riftstalker)) Wound",
+                    "Thrax (Shrowd)": "$t(terms.behemoths.Thrax) ($t(terms.behemoths.Shrowd))",
+                    "Torg (C) Speed": "$t(terms.behemoths.Torgadoro) (C) Speed",
+                    "Torg (C) Survival": "$t(terms.behemoths.Torgadoro) (C) Survival",
+                    "Torg (Charrogg)": "$t(terms.behemoths.Torgadoro) ($t(terms.behemoths.Charrogg))",
+                    "Torg (H) Speed": "$t(terms.behemoths.Torgadoro) (H) Speed",
+                    "Torg (H) Survival": "$t(terms.behemoths.Torgadoro) (H) Survival",
+                    "Torg (Hellion)": "$t(terms.behemoths.Torgadoro) ($t(terms.behemoths.Hellion))",
+                    "Torg (Hellion) Wound": "$t(terms.behemoths.Torgadoro) ($t(terms.behemoths.Hellion)) Wound",
+                    "Torg (hellion)": "$t(terms.behemoths.Torgadoro) (hellion)",
+                    "Urska (Boreus)": "$t(terms.behemoths.Urska) ($t(terms.behemoths.Boreus))",
+                    "Urska (F)    Speed": "$t(terms.behemoths.Urska) (F) Speed",
+                    "Urska (F)  Speed": "$t(terms.behemoths.Urska) (F) Speed",
+                    "Urska (F) Speed": "$t(terms.behemoths.Urska) (F) Speed",
+                    "Urska (F) Survival": "$t(terms.behemoths.Urska) (F) Survival",
+                    "Urska (Frostwülf)": "$t(terms.behemoths.Urska) ($t(terms.behemoths.Frostwülf))",
+                    "Urska (Pangar)": "$t(terms.behemoths.Urska) ($t(terms.behemoths.Pangar))",
+                    "Urska (Wülf)": "$t(terms.behemoths.Urska) ($t(terms.behemoths.Frostwülf))",
+                    "Urska (Wülf) Wound": "$t(terms.behemoths.Urska) ($t(terms.behemoths.Frostwülf)) Wound",
+                    "Valomyr": "$t(terms.behemoths.Valomyr)"
+                },
+                "categories": {
+                    "Artificer": {
+                        "description": "L'Artificere dispone di un drone che è possibile controllare. Esso ha più funzioni a seconda di ciò che si sta mirando: se il bersaglio è il terreno, crea un'aura curativa e protettiva che blocca i proiettili dei Behemoth; se il bersaglio è un giocatore crea un'aura di guarigione e di protezione che segue il giocatore; se il bersaglio è un giocatore abbattuto lo fa rivivere e crea un'aura di guarigione e di protezione che lo segue; e, se si punta ad un Behemoth, ne marca una parte che subisce danni extra.",
+                        "name": "Artificiere"
+                    },
+                    "Bastion": {
+                        "description": "Il Bastione presenta un guadagno di scudi più alto dai potenziamenti e la capacità passiva di generare scudi quando viene inflitto del danno. La sua abilità attiva consuma tutto lo scudo che attualmente hai e infligge danni in base a quanto scudo è stato consumato. Trascurare l'abilità attiva può potenzialmente ridurre significativamente i tuoi danni.",
+                        "name": "Bastione"
+                    },
+                    "Catalyst": {
+                        "description": "Queste sono le migliori build che puoi avere per la caccia generale, massimizzando i danni e utilizzando il tonico incalzante come fonte di velocità di attacco.\nTonici consigliati per danni massimi: Frenesia, Incalzante, Aether.",
+                        "name": "Catalizzatore"
+                    },
+                    "Discipline": {
+                        "description": "La Disciplina è un Omnicella ad alto rischio ma anche ad alto guadagno, caratterizzata da una capacità di parata ai danni che ti permette di accumulare danni critici se viene attivata correttamente l'abilità. Al massimo delle cariche, ti garantisce una grande probabilità di critico.",
+                        "name": "Disciplina"
+                    },
+                    "Escalations": {
+                        "description": "Build per affrontare le ascese. Include build senza Equipaggiamento delle ascese / prove",
+                        "name": "Ascese",
+                        "subcategoryDescription": {
+                            "heroics": "Build per le varie ascese eroiche. Usa \"Catalizzatore\". Tonici consigliati: Frenesia, Incalzante, dell'Aether.\nIl tonico del bastione per la soppravivenza.",
+                            "legendaries": "Build per le varie ascese.",
+                            "preEsca": "Build per le varie ascese. Non contiene ne celle delle prove ne equipaggiamento delle ascese."
+                        }
+                    },
+                    "Exotics": {
+                        "description": "Build che usano armi ed elmi di rarità Esotica. Non meta e spesso peggiori delle armi/armature standard, a eccezione del'Edito Lavico.",
+                        "name": "Esotiche"
+                    },
+                    "Iceborne": {
+                        "description": "Sangue Freddo conferisce ruba vita e riduzione dei danni (meno vita hai, maggiore sono i bonus).\nL'abilità attiva garantisce HyperArmor (non vieni stordito dagli attacchi) e ulteriore ruba vita. L'abilità attiva infligge più danni a vita massima.",
+                        "name": "Sangue Freddo"
+                    },
+                    "Revenant": {
+                        "description": "Revenant is a high-risk high-reward Omnicell, featuring an active ability that consumes up to 500 HP to summon up to five umbral tendrils that deal high damage and put you in the Revenant state. When tendrils hit a target, they generate Void Orbs, collecting them gives you stacks of Void Energy, each providing a 4% damage while in Revenant state, a 1 second extension to Revenant state, and 115 healing over 10 seconds — after Revenant expires.",
+                        "name": "Redivivo"
+                    },
+                    "Tempest": {
+                        "description": "Tempesta garantisce un 10% di velocità d'attacco passiva e l'abilità di ottenere cariche di velocità quando schivi gli attacchi. Utilizzare l'omnicella consuma una carica di velocità per Infliggere danni, il danno aumenta più è alta la velocità di movimento. Il danno bonus si applica solamente alle parti non rotte",
+                        "name": "Tempesta"
+                    }
+                },
+                "title": "Builds di Dauntless in Meta - 1.10+"
+            },
+            "note": "Questa lista di builds è automaticamente riportata da <a href='{{spreadsheetLink}}' target='_blank' style='color: white;'> Community Meta Builds Spreadsheet</a>, se hai un feedback per favore fallo sapere alle persone nel canale #meta-discussion channel sul <a href='{{officialDiscordServer}}' target='_blank' style='color: white;'>server Discord ufficiale di Dauntless</a>!",
+            "subcategories": {
+                "The Hunger": "L'affamato",
+                "heroics": "Eroiche",
+                "legendaries": "Leggendarie",
+                "preEsca": "Pre-Ascesa"
+            },
+            "title": "Build Meta",
+            "vsElement": {
+                "Blaze": "vs. Ardente",
+                "Frost": "vs. gelida",
+                "Radiant": "Vs. Radiante",
+                "Shock": "vs. Folgorante",
+                "Terra": "Vs. Terrestre",
+                "Umbral": "Vs. Oscuro"
+            }
+        },
+        "newbuild": {
+            "title": "Crea una nuova build"
+        },
+        "settings": {
+            "community-language": "Questa lingua non è ufficialmente supportata da Dauntless, ma i membri della nostra community hanno deciso di aggiungere la traduzione per Dauntless Builder in ogni caso.",
+            "data": "Application Data",
+            "data-export": "Esporta",
+            "data-import": "Importa",
+            "data-text": "Al momento Dauntless Builder sta archiviando tutti i dati nel tuo Browser, cambiare dispositivo o Browser non manterrà nessuna delle tue builds preferite e/o altri dati. In futuro permetteremo di archiviare i dati in cloud, intanto è consigliato utilizzare la funzione \"importa/esporta\"(in impostazioni) per fare un backup dei dati e/o trasferirli tra dispositivi.",
+            "dev-mode-toggle": "Attiva/Disattiva Modalità Sviluppatore",
+            "enable-light-mode": "Abilità la modalità luminosa (usare a proprio rischio)",
+            "export-logs": "Export logs",
+            "finder-options": "Build Finder Options",
+            "general": "Generali",
+            "language": "Lingua",
+            "misc": "Varie",
+            "title": "Impostazioni"
+        },
+        "trials": {
+            "description": "Meta builds for Trials encounters, these are not general hunt builds.",
+            "generated": {
+                "tips": {
+                    "Boreus [*].0": "You can use the Bombers and the Weak Spot to delay Boreus' Aethercharge. (the shield phase)",
+                    "Charrogg.0": "L'impatto della zampa anteriore sinistra del Charrogg non ti colpisce se sei vicino al suo collo.",
+                    "Charrogg.1": "Le parti più deboli del Charrogg sono le sacche lanciafiamme (una su ogni lato della testa e del ventre).",
+                    "Embermane.0": "Usa l'Embermane per proteggerti dalle sfere dei piloni elettrizzanti.",
+                    "Gnasher.0": "You can bait Gnasher's interrupt by getting close to him at the start of the fight. The cooldown resets on enrage.",
+                    "Kharabak.0": "*Non farti colpire dalle api.",
+                    "Kharabak.1": "*For wound focused weapons use insight tonic instead of aetherdrive",
+                    "Koshai.0": "You can bait the frontal interrupt into the turn-around interrupt in a loop.",
+                    "Koshai.1": "Like all Behemoths, Koshai's enrage resets the timer on the interrupt, position yourself to bait it right after the animation ends.",
+                    "Koshai.2": "Koshai grows its antlers at around 1 minute, be ready for the damage window that follows.",
+                    "Pangar.0": "Pangar's interruptable roll is very easy to bait (does it twice in a row only), and the cooldown gets reset on enrage.",
+                    "Pangar.1": "La rotolata interrompibile del Pangar al momento è buggata e non infligge alcun danno se non prorpio alla fine. Sfruttala per interruzioni molto semplici.",
+                    "Quillshot.0": "You can build Skarn lantern/Frostwülf shield on the platform.",
+                    "Rezakiri.0": "Be sure to use Revenant between 500 and 600 HP to keep Shrowd's Unique Effect active.",
+                    "Shadowtouched Koshai.0": "Puoi innescare l'interruzione all'inizio abbastanza facilmente, e l'interruzione della svolta in seguito, proprio come il normale Koshai.",
+                    "Shadowtouched Koshai.1": "La seconda volta che il Koshai Foscomanto va sotto terra, emerge il più lontano possibile da qualche parte nell'arena e spara palle d'ombra verso di te, durante questo periodo è estremamente vulnerabile ai danni.",
+                    "Shadowtouched Nayzaga.0": "Proprio come il normale Nayzaga, il Nayzaga Foscomanto inizia la lotta con la sua doppia interruzione in scivolata.",
+                    "Shadowtouched Nayzaga.1": "L'impatto evoca-clone del Nayzaga non infligge danno, solo il clone lo fa.",
+                    "Shadowtouched Nayzaga.2": "Nel momento in cui entra nel suo portale, preparati per l'interruzione.",
+                    "Shrike.0": "Le parti più vulnerabili dello Shrike sono la testa e le ali.",
+                    "Shrike.1": "Gli Shrike possono essere subito colpiti dopo la loro furia.",
+                    "Shrowd.0": "Se salti su uno Shrowd al momento del suo teletrasporto, puoi usare il contrattacco della Disciplina mentre si infuria.",
+                    "Skarn.0": "Se non usi armi stordenti (pugni corazzati, martelli) concentrati sulla coda durante la furia, l'hitbox prende molto spazio lì.",
+                    "Skarn.1": "Unlike other weapons Repeaters prefer Drask bond because you want to be shooting the head for the whole run.",
+                    "Thunderdeep Drask.0": "He do be a fast boi."
+                },
+                "title": "Dauntless Trials Builds - 1.10+"
+            },
+            "title": "Prove"
+        }
+    },
+    "terms": {
+        "active": "Attiva",
+        "active-ability": "Abilità Attiva",
+        "armour-alt": {
+            "Arms": "Braccia",
+            "Head": "Elmo",
+            "Legs": "Gambe",
+            "Torso": "Busto"
+        },
+        "arms-armour": "Guanti d'arme",
+        "behemoths": {
+            "Agarus": "Agarus",
+            "Alyra": "Alyra",
+            "Boreus": "Boreus",
+            "Charrogg": "Charrogg",
+            "Chronovore": "Il Cronovoro",
+            "Deepfrost Gnasher": "Gnasher algente",
+            "Deepfrost Skarn": "Skarn algente",
+            "Drask": "Drask",
+            "Embermane": "Embermane",
+            "Fenroar": "Fenroar",
+            "Flameborn Gnasher": "Gnasher fiammeggiante",
+            "Flameborn Quillshot": "Quillshot fiammeggiante",
+            "Flameborn Rezakiri": "Rezakiri fiammeggiante",
+            "Frostwülf": "Frostwülf",
+            "Gnasher": "Gnasher",
+            "Hellion": "Hellion",
+            "Kharabak": "Kharabak",
+            "Koshai": "Koshai",
+            "Lightbound Boreus": "Boreus alboreo",
+            "Lightbound Koshai": "Koshai alboreo",
+            "Malkarion": "Malkarion",
+            "Nayzaga": "Nayzaga",
+            "Pangar": "Pangar",
+            "Phaelanx": "Phaelanx",
+            "Quillshot": "Quillshot",
+            "Rezakiri": "Rezakiri",
+            "Riftstalker": "Riftstalker",
+            "Sahvyt": "Sahvyt",
+            "Shadowtouched Drask": "Drask foscomanto",
+            "Shadowtouched Koshai": "Koshai foscomanto",
+            "Shadowtouched Nayzaga": "Nayzaga foscomanto",
+            "Shrike": "Shrike",
+            "Shrowd": "Shrowd",
+            "Skarn": "Skarn",
+            "Skraev": "Skraev",
+            "Sporestruck Charrogg": "Charrogg sporizzato",
+            "Stormclaw": "Stormclaw",
+            "The Chronovore": "$t(terms.behemoths.Chronovore)",
+            "Thrax": "Thrax",
+            "Thunderdeep Drask": "Drask tuonante",
+            "Torgadoro": "Torgadoro",
+            "Urska": "Urska",
+            "Valomyr": "Valomyr"
+        },
+        "bond-weapon": "Legame arma",
+        "cancel": "Annulla",
+        "cell": "Cella",
+        "cell-slot": "Slot cella",
+        "cell-type": {
+            "Alacrity": "Alacrità",
+            "Brutality": "Brutalità",
+            "Finesse": "Eleganza",
+            "Fortitude": "Vigore",
+            "Insight": "Intuizione",
+            "Prismatic": "Prismatica"
+        },
+        "cells": "Celle",
+        "close": "Chiudi",
+        "elemental-type": "Elemento",
+        "elemental-types": {
+            "Blaze": "Ardente",
+            "Frost": "Gelida",
+            "Radiant": "Radiante",
+            "Shock": "Folgorante",
+            "Terra": "Terrestre",
+            "Umbral": "Oscura"
+        },
+        "head-armour": "Elmo",
+        "hold": "Trattenuto",
+        "lantern": "Lanterna",
+        "legs-armour": "Gambali",
+        "omnicell": "Omnicella",
+        "part": "Parte",
+        "parts": {
+            "chamber": "Camera",
+            "grip": "Calcio",
+            "mod": "Modifica",
+            "special": "Special"
+        },
+        "passive": "Passiva",
+        "perks": "Abilità",
+        "power": "Potenza",
+        "resistance": "Resistenza",
+        "save": "Salva",
+        "search": "Cerca",
+        "torso-armour": "Corazza",
+        "unique-effect": "Effetto unico",
+        "unselect": "Seleziona nulla",
+        "weapon": "Arma",
+        "weapon-type": "Tipo di arma",
+        "weapon-types": {
+            "AetherStrikers": "Pugni corazzati",
+            "Axe": "Ascia",
+            "ChainBlades": "Lame a catena",
+            "Hammer": "Martello",
+            "Repeater": "Pistole",
+            "Sword": "Spada",
+            "WarPike": "Lancia da guerra"
+        }
+    }
+}

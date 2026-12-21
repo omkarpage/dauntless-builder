@@ -1,0 +1,48 @@
+{
+    "name": "dauntless-builder",
+    "version": "1.0.0",
+    "private": true,
+    "type": "module",
+    "description": "Create and share Dauntless builds with your friends",
+    "license": "AGPL-3.0",
+    "author": "omkarpage",
+    "scripts": {
+        "dev": "vite",
+        "build": "tsc --noEmit && vite build",
+        "preview": "vite preview",
+        "test": "vitest run",
+        "test:watch": "vitest"
+    },
+    "dependencies": {
+        "hashids": "2.3.0",
+        "i18next": "^23.16.8",
+        "i18next-browser-languagedetector": "^7.2.2",
+        "i18next-resources-to-backend": "^1.2.1",
+        "just-kebab-case": "^4.2.0",
+        "lucide-react": "^0.469.0",
+        "md5": "^2.3.0",
+        "react": "^18.3.1",
+        "react-dom": "^18.3.1",
+        "react-hot-toast": "^2.5.2",
+        "react-i18next": "^14.1.1",
+        "react-router-dom": "^6.28.1",
+        "sqids": "0.3.0",
+        "ts-pattern": "^5.6.2",
+        "zustand": "^4.5.6"
+    },
+    "devDependencies": {
+        "@types/hashids": "^2.0.0",
+        "@types/md5": "^2.3.6",
+        "@types/node": "^22.10.5",
+        "@types/react": "^18.3.18",
+        "@types/react-dom": "^18.3.5",
+        "@vitejs/plugin-react": "^4.3.4",
+        "autoprefixer": "^10.4.20",
+        "postcss": "^8.4.49",
+        "tailwindcss": "^3.4.17",
+        "typescript": "^5.7.3",
+        "vite": "^5.4.11",
+        "vite-plugin-pwa": "^2.0.0",
+        "vitest": "^2.1.8"
+    }
+}
